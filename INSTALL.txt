@@ -1,0 +1,11 @@
+GOAL PREDICTOR 3.1 – INSTALLATION
+
+Appen består av statiska webb-filer. Ingen serverkod eller API-nyckel krävs.
+1. Packa upp ZIP-filen.
+2. Publicera alla filer i samma mapp på en HTTPS-webbserver, exempelvis GitHub Pages eller en statisk webbtjänst. Index.html ska vara startsida.
+3. Öppna den publicerade adressen i Safari på iPhone.
+4. Tryck Dela > Lägg till på hemskärmen > Lägg till (aktivera Öppna som webbapp om alternativet visas).
+5. Öppna appen från hemskärmen. Efter första lyckade laddningen och cachelagringen kan den användas offline.
+
+En lös HTML-fil kan öppnas i en webbläsare som tillåter lokala HTML-filer och JavaScript. iOS förhandsvisning i Filer kan blockera JavaScript. För installation på hemskärmen behövs en publicerad webbadress.
+Appen har inga automatiska matchdata. Alla beräkningar sker lokalt. Inmatningar sparas i webbläsaren om lagring tillåts. Ingen empirisk kalibrering av den kombinerade modellen har utförts.
